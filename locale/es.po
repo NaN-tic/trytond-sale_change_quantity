@@ -91,3 +91,7 @@ msgstr "Cancelar"
 msgctxt "wizard_button:sale.change_line_quantity,start,modify:"
 msgid "Modify"
 msgstr "Modificar"
+
+msgctxt "model:sale.change_line_quantity.start,string:"
+msgid "Sale Change Line Quantity Start"
+msgstr "Inicio del cambio de cantidad de la línea de venta"
